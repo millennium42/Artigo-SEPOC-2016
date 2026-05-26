@@ -1,0 +1,15 @@
+# Ambientes virtuais e dependencias instaladas localmente nao pertencem ao artigo.
+.venv/
+
+# O pacote oficial OCPP e extraido sob demanda e nao deve ser republicado no repositorio.
+.cache/
+
+# Arquivos temporarios e caches produzidos pelo interpretador e pelos testes.
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Os resultados numericos e figuras sao regeneraveis pela execucao experimental.
+results/*
+!results/.gitkeep
+

@@ -1,0 +1,25 @@
+{
+  "station": {
+    "battery_count": 150,
+    "battery_capacity_kwh": 3.0,
+    "initial_ready_batteries": 90,
+    "initial_ready_soc": 0.9,
+    "initial_depleted_soc": 0.4,
+    "soc_min": 0.2,
+    "soc_ready": 0.8,
+    "soc_max": 0.95,
+    "minimum_ready_batteries": 30,
+    "inverter_max_charge_kw": 120.0,
+    "inverter_max_discharge_kw": 120.0,
+    "pv_peak_kw": 25.0,
+    "auxiliary_load_kw": 1.0,
+    "eta_charge": 0.95,
+    "eta_discharge": 0.95
+  },
+  "simulation": {
+    "step_seconds": 60,
+    "horizon_minutes": 120,
+    "dispatch_duration_minutes": 30
+  }
+}
+

@@ -1,0 +1,9 @@
+# Dependencia para executar as mensagens reais em um enlace WebSocket local.
+websockets>=14.0,<16.0
+# Dependencia para conferir mensagens OCPP contra os schemas oficiais JSON.
+jsonschema>=4.23,<5.0
+# Dependencia para produzir figuras vetoriais e raster prontas para o artigo.
+matplotlib>=3.9,<4.0
+# Dependencia para executar a bateria de testes automatizados.
+pytest>=8.3,<9.0
+

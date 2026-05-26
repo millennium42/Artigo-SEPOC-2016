@@ -1,0 +1,6 @@
+websockets<16.0,>=14.0
+jsonschema<5.0,>=4.23
+matplotlib<4.0,>=3.9
+
+[dev]
+pytest<9.0,>=8.3
